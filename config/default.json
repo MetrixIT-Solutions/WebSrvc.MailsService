@@ -1,0 +1,19 @@
+{
+    "appName": "MailService",
+    "license": "Copyright (C) Skillworks IT Solutions - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Jan 2023",
+    "mySalt": "86cf75841318f5137097f2157d9a9ea5",
+    "mySaltLen": 32,
+    "myCity": "Hyderabad",
+    "myState": "Telangana",
+    "myCountry": "India",
+
+    "logName": "ProdMailServiceLogger",
+    "logFilesPath": "logs/websrvc.mailsservice.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "chars": "abcdefghijklmnopqrstuvwxyz",
+
+    "collCustsMail": "sent_mails",
+    "collCustsMailSmtps": "mail_smtps"
+}

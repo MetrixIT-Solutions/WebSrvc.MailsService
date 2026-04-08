@@ -1,0 +1,23 @@
+{
+    "license": "Copyright (C) Skillworks IT Solutions - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Jan 2023",
+    "mongoDBConnection": "mongodb://localhost:27017/swit_testmails",
+
+    "fromMail": "skillworksit@gmail.com",
+    "fromMailPswd": "jcbepfnnuspxsqum",
+    "mailServerHost": "smtp.gmail.com",
+    "mailServerPort": 465,
+    "toMails": "skillworksit@gmail.com",
+    "senderAdrs": "No Reply <skillworksit@gmail.com>",
+    "serverName": "",
+    "service": "gmail",
+    "mailType": "Test - ",
+
+    "lclPath": "files",
+    "awsAccessKey": "AKIAZEHQA5VLHXOHWBUI",
+    "awsSecretKey": "${AWS_SECRET_ACCESS_KEY}",
+    "awsRegion": "ap-south-1",
+    "awsBucketName": "switdev.mails",
+    "awsS3Bucket": "https://s3.ap-south-1.amazonaws.com/switdev.mails/",
+
+    "apiDomain": "https://mailapi.skillworksit.com/tsend/"
+}
